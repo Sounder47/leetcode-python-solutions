@@ -11,6 +11,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Recursion
 |  |
@@ -47,6 +48,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Hash Table
 |  |
