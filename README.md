@@ -14,6 +14,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Recursion
 |  |
@@ -58,10 +59,12 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Depth-First Search
 |  |
@@ -81,6 +84,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
