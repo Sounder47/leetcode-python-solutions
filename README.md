@@ -6,12 +6,14 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0779-k-th-symbol-in-grammar) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Recursion
 |  |
@@ -20,6 +22,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -49,10 +52,12 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## String
 |  |
@@ -75,6 +80,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
