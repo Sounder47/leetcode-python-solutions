@@ -60,6 +60,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
+| [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Hash Table
 |  |
@@ -126,4 +127,8 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Prefix Sum
+|  |
+| ------- |
+| [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 <!---LeetCode Topics End-->
