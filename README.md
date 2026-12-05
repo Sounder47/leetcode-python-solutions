@@ -60,6 +60,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Hash Table
@@ -94,6 +95,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
@@ -126,9 +128,15 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
