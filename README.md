@@ -64,6 +64,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
+| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -75,6 +76,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -137,6 +139,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
+| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
