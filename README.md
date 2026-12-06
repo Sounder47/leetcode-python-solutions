@@ -63,6 +63,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
@@ -123,6 +124,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0338-counting-bits) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -163,4 +165,8 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Sliding Window
+|  |
+| ------- |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 <!---LeetCode Topics End-->
