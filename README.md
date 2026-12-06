@@ -31,6 +31,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Combinatorics
 |  |
 | ------- |
@@ -78,6 +79,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -144,6 +146,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -169,4 +172,5 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 <!---LeetCode Topics End-->
