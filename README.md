@@ -30,6 +30,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Combinatorics
@@ -61,6 +62,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
