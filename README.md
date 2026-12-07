@@ -84,6 +84,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -131,6 +132,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0338-counting-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0338-counting-bits) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -177,4 +179,8 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
