@@ -71,6 +71,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 ## Hash Table
 |  |
@@ -153,6 +154,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
 ## Heap (Priority Queue)
 |  |
