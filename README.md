@@ -6,183 +6,183 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Math
 |  |
 | ------- |
-| [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0231-power-of-two) |
-| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
-| [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0779-k-th-symbol-in-grammar) |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
-| [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
-| [0191-number-of-1-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0191-number-of-1-bits) |
-| [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0231-power-of-two) |
-| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
-| [0338-counting-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0338-counting-bits) |
-| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
-| [0461-hamming-distance](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0461-hamming-distance) |
-| [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0779-k-th-symbol-in-grammar) |
+| [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0338-counting-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0338-counting-bits) |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
+| [0461-hamming-distance](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0461-hamming-distance) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
 ## Recursion
 |  |
 | ------- |
-| [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0231-power-of-two) |
-| [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0779-k-th-symbol-in-grammar) |
+| [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0231-power-of-two) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
 ## Binary Search
 |  |
 | ------- |
-| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
-| [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0540-single-element-in-a-sorted-array) |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
-| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
-| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0540-single-element-in-a-sorted-array) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 ## Combinatorics
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 ## Number Theory
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 ## Euclidean Algorithm
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
-| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1201-ugly-number-iii) |
+| [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 ## Array
 |  |
 | ------- |
-| [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0136-single-number) |
-| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
-| [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0540-single-element-in-a-sorted-array) |
-| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
-| [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
-| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
-| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
-| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
-| [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
-| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
-| [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2256-minimum-average-difference) |
-| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
+| [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0136-single-number) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0540-single-element-in-a-sorted-array) |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
+| [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1109-corporate-flight-bookings) |
+| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2256-minimum-average-difference) |
+| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
 ## Hash Table
 |  |
 | ------- |
-| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
-| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
-| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 ## String
 |  |
 | ------- |
-| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
-| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
-| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
-| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
-| [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
-| [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
+| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
-| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
-| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
-| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
 |  |
 | ------- |
-| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 ## Sorting
 |  |
 | ------- |
-| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0268-missing-number) |
-| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0389-find-the-difference) |
-| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
-| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
+| [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
-| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
-| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 ## Divide and Conquer
 |  |
 | ------- |
-| [0191-number-of-1-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0191-number-of-1-bits) |
+| [0191-number-of-1-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0191-number-of-1-bits) |
 ## Dynamic Programming
 |  |
 | ------- |
-| [0338-counting-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0338-counting-bits) |
-| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [0338-counting-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0338-counting-bits) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Two Pointers
 |  |
 | ------- |
-| [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
-| [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
-| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
-| [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
-| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
-| [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1109-corporate-flight-bookings) |
-| [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
-| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
-| [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2256-minimum-average-difference) |
-| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2381-shifting-letters-ii) |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
+| [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1109-corporate-flight-bookings) |
+| [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
+| [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2256-minimum-average-difference) |
+| [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
-| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1094-car-pooling) |
+| [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
 ## Counting
 |  |
 | ------- |
-| [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1854-maximum-population-year) |
+| [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
 ## Eulerian Circuit
 |  |
 | ------- |
-| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 ## Eulerian Path
 |  |
 | ------- |
-| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
-| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 ## Sliding Window
 |  |
 | ------- |
-| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
-| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 ## Greedy
 |  |
 | ------- |
-| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
