@@ -33,6 +33,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0540-single-element-in-a-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 ## Combinatorics
 |  |
@@ -69,6 +70,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2256-minimum-average-difference) |
@@ -140,10 +142,12 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Two Pointers
 |  |
 | ------- |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -192,4 +196,8 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 <!---LeetCode Topics End-->
