@@ -75,6 +75,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
 ## Hash Table
@@ -83,6 +84,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
@@ -156,6 +158,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
+| [2295-replace-elements-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
