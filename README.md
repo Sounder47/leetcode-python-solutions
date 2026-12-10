@@ -98,6 +98,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3884-first-matching-character-from-both-ends) |
@@ -199,6 +200,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Greedy
 |  |
 | ------- |
