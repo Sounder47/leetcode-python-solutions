@@ -25,6 +25,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0231-power-of-two) |
+| [0394-decode-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0394-decode-string) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
 ## Binary Search
 |  |
@@ -90,6 +91,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
+| [0394-decode-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0394-decode-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
@@ -152,6 +154,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0394-decode-string) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
