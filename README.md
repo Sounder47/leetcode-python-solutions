@@ -70,6 +70,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1109-corporate-flight-bookings) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
@@ -195,6 +196,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Sliding Window
 |  |
 | ------- |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 ## Greedy
