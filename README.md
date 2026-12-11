@@ -66,6 +66,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0136-single-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0136-single-number) |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0540-single-element-in-a-sorted-array) |
+| [1052-grumpy-bookstore-owner](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1052-grumpy-bookstore-owner) |
 | [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1109-corporate-flight-bookings) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
@@ -200,6 +201,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Sliding Window
 |  |
 | ------- |
+| [1052-grumpy-bookstore-owner](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1052-grumpy-bookstore-owner) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
