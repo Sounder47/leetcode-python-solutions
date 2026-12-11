@@ -103,6 +103,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -154,6 +155,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
