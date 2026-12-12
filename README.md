@@ -10,6 +10,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -82,6 +83,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [2295-replace-elements-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -127,6 +129,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
 | [1094-car-pooling](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1094-car-pooling) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
@@ -211,6 +214,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
