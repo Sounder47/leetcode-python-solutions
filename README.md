@@ -77,6 +77,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2090-k-radius-subarray-averages) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
@@ -114,12 +115,14 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -229,5 +232,6 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
