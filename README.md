@@ -86,6 +86,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2381-shifting-letters-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -234,4 +235,8 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
