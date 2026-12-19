@@ -77,6 +77,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2090-k-radius-subarray-averages) |
@@ -104,6 +105,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -167,6 +169,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sounder47/leetcode-python-solutions/tree/main/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
