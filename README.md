@@ -8,6 +8,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | ------- |
 | [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0319-bulb-switcher) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -259,4 +260,8 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
