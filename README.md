@@ -9,6 +9,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0231-power-of-two](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -22,6 +23,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0338-counting-bits](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0779-k-th-symbol-in-grammar) |
 ## Recursion
 |  |
@@ -124,6 +126,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -131,6 +134,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
