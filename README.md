@@ -83,6 +83,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2090-k-radius-subarray-averages](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2090-k-radius-subarray-averages) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2097-valid-arrangement-of-pairs) |
@@ -102,6 +103,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -117,6 +119,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [1844-replace-all-digits-with-characters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2024-maximize-the-confusion-of-an-exam) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sounder47/leetcode-python-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2262-total-appeal-of-a-string) |
@@ -226,6 +229,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [1854-maximum-population-year](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1854-maximum-population-year) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Eulerian Circuit
 |  |
