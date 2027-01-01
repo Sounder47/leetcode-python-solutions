@@ -36,6 +36,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0540-single-element-in-a-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -285,4 +286,8 @@ LeetCode solutions in Python with explanations and complexity analysis
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
