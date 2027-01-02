@@ -104,6 +104,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0268-missing-number](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -116,6 +117,7 @@ LeetCode solutions in Python with explanations and complexity analysis
 | [0389-find-the-difference](https://github.com/Sounder47/leetcode-python-solutions/tree/main/0389-find-the-difference) |
 | [0394-decode-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/0394-decode-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Sounder47/leetcode-python-solutions/tree/main/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1813-sentence-similarity-iii](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1813-sentence-similarity-iii) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sounder47/leetcode-python-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
